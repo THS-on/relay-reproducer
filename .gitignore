@@ -1,0 +1,13 @@
+# Kernel module build artifacts
+mod/*.cmd
+mod/*.o
+mod/*.ko
+mod/*.mod
+mod/*.mod.c
+mod/*.mod.o
+mod/*.symvers
+mod/modules.order
+mod/.tmp_versions/
+
+# Client binary
+client/relay_repro_client
